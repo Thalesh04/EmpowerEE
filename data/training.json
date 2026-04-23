@@ -1,0 +1,18 @@
+[
+    {
+        "id": "TR-001",
+        "title": "Leadership Essentials",
+        "duration": "2 days",
+        "level": "Intermediate",
+        "description": "Develop leadership skills for team leads and managers. Includes communication, delegation, and conflict resolution.",
+        "seats_available": 15
+    },
+    {
+        "id": "TR-002",
+        "title": "Communication Skills",
+        "duration": "1 day",
+        "level": "Beginner",
+        "description": "Enhance verbal and written communication, active listening, and presentation skills.",
+        "seats_available": 20
+    }
+]

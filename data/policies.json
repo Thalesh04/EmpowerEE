@@ -1,0 +1,23 @@
+[
+    {
+        "id": "POL-001",
+        "title": "Remote Work Policy",
+        "category": "Workplace",
+        "content": "Employees can work remotely 2 days per week. Full remote options available with manager approval. Home office stipend of $500 provided.",
+        "effectiveDate": "2024-01-01"
+    },
+    {
+        "id": "POL-002",
+        "title": "PTO and Leave Policy",
+        "category": "Benefits",
+        "content": "15 days of PTO per year accrued monthly. Additional 5 sick days. Unlimited PTO after 2 years of employment.",
+        "effectiveDate": "2024-01-01"
+    },
+    {
+        "id": "POL-003",
+        "title": "Code of Conduct",
+        "category": "Ethics",
+        "content": "All employees must maintain professional behavior, respect diversity, and follow data privacy guidelines.",
+        "effectiveDate": "2024-01-01"
+    }
+]

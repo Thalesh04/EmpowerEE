@@ -1,0 +1,20 @@
+[
+    {
+        "id": "BEN-001",
+        "name": "Health Insurance",
+        "description": "Comprehensive medical, dental, and vision coverage. 80% company-paid premium.",
+        "providers": ["Blue Cross", "Kaiser"]
+    },
+    {
+        "id": "BEN-002",
+        "name": "401(k) Plan",
+        "description": "100% match on first 5% of salary. Vested immediately. Pre-tax and Roth options available.",
+        "match": "5%"
+    },
+    {
+        "id": "BEN-003",
+        "name": "Wellness Stipend",
+        "description": "$2,000 annual stipend for gym memberships, mental health apps, ergonomic equipment.",
+        "amount": "$2,000/year"
+    }
+]

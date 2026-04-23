@@ -1,0 +1,18 @@
+[
+    {
+        "id": "SURV-001",
+        "period": "Q1 2024",
+        "avg_score": 4.2,
+        "responses": 245,
+        "engagement_rate": 87,
+        "top_insights": "Great collaboration, want more growth opportunities"
+    },
+    {
+        "id": "SURV-002",
+        "period": "Q4 2023",
+        "avg_score": 4.0,
+        "responses": 238,
+        "engagement_rate": 85,
+        "top_insights": "Positive culture, improve recognition programs"
+    }
+]
